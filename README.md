@@ -1,16 +1,20 @@
-# travelling
+# 🧭 Travelling App
 
-A new Flutter project.
+**Trip categories** · **Details** · **Favorites**
 
-## Getting Started
+Browse trip categories, open the details, and save favorites. This Flutter project uses GetX for state management.
 
-This project is a starting point for a Flutter application.
+## Explore and save
 
-A few resources to get you started if this is your first Flutter project:
+- Browse trip categories and category details
+- Save favourites, responsive layouts
+- State management with GetX
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🛠️ Try it locally
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+From the project root, try the commands below. Startup has not been tested for this README.
+
+```bash
+flutter pub get
+flutter run
+```
